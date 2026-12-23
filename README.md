@@ -106,3 +106,9 @@ $tool = '.\skills\skydive-windows-fix\scripts\Repair-Skydive.ps1'
 ---
 
 **[杰德 Jed · jedliuai.com](https://jedliuai.com)**　｜　个人实测整理，独立维护，与 OpenAI 官方无隶属关系。
+
+---
+
+<!-- jedliuai-footer -->
+由 **[杰德Jed](https://jedliuai.com/)**（Jed Liu）维护 · 用 AI 重构工作、生活与创作。<br />
+[全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
