@@ -1,0 +1,6 @@
+*.log
+.repair-backup/
+worklog/
+.env*
+Thumbs.db
+.DS_Store

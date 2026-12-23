@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skydive 启动修复助手"
+  short_description: "排查 Windows 上 Skydive 打不开的问题，确认路径后再修复"
+  default_prompt: "用 $skydive-windows-fix 检查 Skydive 为什么打不开，先告诉我检查结果。"
